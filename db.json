@@ -1,0 +1,17 @@
+{
+  "books": [
+    {
+      "title": "Updated Title",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "title": "To Kill a Mockingbird"
+    },
+    {
+      "id": "b3bf",
+      "title": "Test Book"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
